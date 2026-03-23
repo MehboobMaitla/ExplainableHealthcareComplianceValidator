@@ -1,0 +1,23 @@
+# Healthcare Compliance Validator - Requirements
+# Python 3.10+
+
+# Core dependencies
+rdflib>=6.0.2
+owlready2>=0.40
+
+# Web and Dashboard
+streamlit>=1.28.0
+pandas>=2.0.0
+
+# Blockchain
+web3>=6.0.0
+eth-account>=0.9.0
+
+# Utilities
+python-dateutil>=2.8.2
+pytz>=2023.3
+
+# Development (optional)
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0

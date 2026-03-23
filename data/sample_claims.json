@@ -1,0 +1,111 @@
+{
+  "claims_batch_001": [
+    {
+      "transfer_id": "TRX_001",
+      "patient_id": "P_001",
+      "data_type": "substance_abuse",
+      "consent": false,
+      "sender_org": "Addiction Treatment Center A",
+      "receiver_org": "Insurance Company X",
+      "timestamp": "2024-03-20T10:30:00Z",
+      "description": "Substance abuse treatment claim without patient consent"
+    },
+    {
+      "transfer_id": "TRX_002",
+      "patient_id": "P_002",
+      "data_type": "general_health",
+      "consent": true,
+      "sender_org": "Hospital A",
+      "receiver_org": "Hospital B",
+      "timestamp": "2024-03-20T11:00:00Z",
+      "description": "General health data transfer with proper consent"
+    },
+    {
+      "transfer_id": "TRX_003",
+      "patient_id": "P_003",
+      "data_type": "mental_health",
+      "consent": false,
+      "sender_org": "Psychiatric Hospital",
+      "receiver_org": "Research Institution",
+      "timestamp": "2024-03-20T11:30:00Z",
+      "description": "Mental health records shared for research without consent"
+    },
+    {
+      "transfer_id": "TRX_004",
+      "patient_id": "P_004",
+      "data_type": "hiv_status",
+      "consent": true,
+      "sender_org": "Medical Clinic",
+      "receiver_org": "Specialty Hospital",
+      "timestamp": "2024-03-20T12:00:00Z",
+      "description": "HIV status shared with explicit patient authorization"
+    },
+    {
+      "transfer_id": "TRX_005",
+      "patient_id": "P_005",
+      "data_type": "claim_data",
+      "consent": true,
+      "sender_org": "Hospital C",
+      "receiver_org": "Insurance Company Y",
+      "timestamp": "2024-03-20T12:30:00Z",
+      "description": "Insurance claim data with proper authorization"
+    },
+    {
+      "transfer_id": "TRX_006",
+      "patient_id": "P_006",
+      "data_type": "substance_abuse",
+      "consent": true,
+      "sender_org": "Treatment Center B",
+      "receiver_org": "Medical Records Vault",
+      "timestamp": "2024-03-20T13:00:00Z",
+      "description": "Substance abuse treatment data with patient consent"
+    },
+    {
+      "transfer_id": "TRX_007",
+      "patient_id": "P_007",
+      "data_type": "mental_health",
+      "consent": false,
+      "sender_org": "Clinic A",
+      "receiver_org": "External Pharmacy",
+      "timestamp": "2024-03-20T13:30:00Z",
+      "description": "Psychiatric data transferred without authorization"
+    },
+    {
+      "transfer_id": "TRX_008",
+      "patient_id": "P_008",
+      "data_type": "general_health",
+      "consent": false,
+      "sender_org": "Primary Care Center",
+      "receiver_org": "Third-Party Administrator",
+      "timestamp": "2024-03-20T14:00:00Z",
+      "description": "Health data transfer without consent to external org"
+    },
+    {
+      "transfer_id": "TRX_009",
+      "patient_id": "P_009",
+      "data_type": "hiv_status",
+      "consent": false,
+      "sender_org": "Infectious Disease Clinic",
+      "receiver_org": "Data Analytics Company",
+      "timestamp": "2024-03-20T14:30:00Z",
+      "description": "HIV status disclosed without authorization"
+    },
+    {
+      "transfer_id": "TRX_010",
+      "patient_id": "P_010",
+      "data_type": "general_health",
+      "consent": true,
+      "sender_org": "Clinic B",
+      "receiver_org": "Clinic C",
+      "timestamp": "2024-03-20T15:00:00Z",
+      "description": "General health data transfer with consent from same network"
+    }
+  ],
+  "compliance_metadata": {
+    "batch_id": "BATCH_2024_03_20",
+    "created_timestamp": "2024-03-20T10:00:00Z",
+    "organization_name": "Healthcare Data Exchange Network",
+    "total_records": 10,
+    "description": "Sample healthcare claims dataset for compliance testing"
+  }
+}

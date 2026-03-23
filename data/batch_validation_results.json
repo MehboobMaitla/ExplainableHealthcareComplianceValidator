@@ -1,0 +1,219 @@
+{
+  "total_transfers": 10,
+  "compliant": 5,
+  "non_compliant": 5,
+  "total_violations": 5,
+  "compliance_rate": 50.0,
+  "results": [
+    {
+      "is_compliant": false,
+      "patient_id": "P_001",
+      "data_type": "substance_abuse",
+      "has_consent": false,
+      "sender_org": "Addiction Treatment Center A",
+      "receiver_org": "Insurance Company X",
+      "violations": [
+        {
+          "rule_id": "CFR_2_\u00a72.13",
+          "violation_type": "CFR Part 2",
+          "severity": "CRITICAL",
+          "description": "Substance abuse treatment data disclosed without patient authorization",
+          "regulation": "42 CFR Part 2.13",
+          "data_involved": "Substance Abuse Treatment Information",
+          "remediation": "Obtain explicit patient consent or do not share data"
+        }
+      ],
+      "rules_checked": [
+        "CFR_Part_2_Substance_Abuse",
+        "HIPAA_Mental_Health_Protection",
+        "HIPAA_HIV_Status_Protection",
+        "HIPAA_Privacy_Rule",
+        "Minimum_Necessary_Principle"
+      ]
+    },
+    {
+      "is_compliant": true,
+      "patient_id": "P_002",
+      "data_type": "general_health",
+      "has_consent": true,
+      "sender_org": "Hospital A",
+      "receiver_org": "Hospital B",
+      "violations": [],
+      "rules_checked": [
+        "CFR_Part_2_Substance_Abuse",
+        "HIPAA_Mental_Health_Protection",
+        "HIPAA_HIV_Status_Protection",
+        "HIPAA_Privacy_Rule",
+        "Minimum_Necessary_Principle"
+      ]
+    },
+    {
+      "is_compliant": false,
+      "patient_id": "P_003",
+      "data_type": "mental_health",
+      "has_consent": false,
+      "sender_org": "Psychiatric Hospital",
+      "receiver_org": "Research Institution",
+      "violations": [
+        {
+          "rule_id": "HIPAA_\u00a7164.504",
+          "violation_type": "HIPAA",
+          "severity": "HIGH",
+          "description": "Mental health data disclosed without patient authorization",
+          "regulation": "45 CFR \u00a7164.504(g) - Psychotherapy Notes",
+          "data_involved": "Mental Health Treatment Information",
+          "remediation": "Obtain separate, specific consent for mental health data"
+        }
+      ],
+      "rules_checked": [
+        "CFR_Part_2_Substance_Abuse",
+        "HIPAA_Mental_Health_Protection",
+        "HIPAA_HIV_Status_Protection",
+        "HIPAA_Privacy_Rule",
+        "Minimum_Necessary_Principle"
+      ]
+    },
+    {
+      "is_compliant": true,
+      "patient_id": "P_004",
+      "data_type": "hiv_status",
+      "has_consent": true,
+      "sender_org": "Medical Clinic",
+      "receiver_org": "Specialty Hospital",
+      "violations": [],
+      "rules_checked": [
+        "CFR_Part_2_Substance_Abuse",
+        "HIPAA_Mental_Health_Protection",
+        "HIPAA_HIV_Status_Protection",
+        "HIPAA_Privacy_Rule",
+        "Minimum_Necessary_Principle"
+      ]
+    },
+    {
+      "is_compliant": true,
+      "patient_id": "P_005",
+      "data_type": "claim_data",
+      "has_consent": true,
+      "sender_org": "Hospital C",
+      "receiver_org": "Insurance Company Y",
+      "violations": [],
+      "rules_checked": [
+        "CFR_Part_2_Substance_Abuse",
+        "HIPAA_Mental_Health_Protection",
+        "HIPAA_HIV_Status_Protection",
+        "HIPAA_Privacy_Rule",
+        "Minimum_Necessary_Principle"
+      ]
+    },
+    {
+      "is_compliant": true,
+      "patient_id": "P_006",
+      "data_type": "substance_abuse",
+      "has_consent": true,
+      "sender_org": "Treatment Center B",
+      "receiver_org": "Medical Records Vault",
+      "violations": [],
+      "rules_checked": [
+        "CFR_Part_2_Substance_Abuse",
+        "HIPAA_Mental_Health_Protection",
+        "HIPAA_HIV_Status_Protection",
+        "HIPAA_Privacy_Rule",
+        "Minimum_Necessary_Principle"
+      ]
+    },
+    {
+      "is_compliant": false,
+      "patient_id": "P_007",
+      "data_type": "mental_health",
+      "has_consent": false,
+      "sender_org": "Clinic A",
+      "receiver_org": "External Pharmacy",
+      "violations": [
+        {
+          "rule_id": "HIPAA_\u00a7164.504",
+          "violation_type": "HIPAA",
+          "severity": "HIGH",
+          "description": "Mental health data disclosed without patient authorization",
+          "regulation": "45 CFR \u00a7164.504(g) - Psychotherapy Notes",
+          "data_involved": "Mental Health Treatment Information",
+          "remediation": "Obtain separate, specific consent for mental health data"
+        }
+      ],
+      "rules_checked": [
+        "CFR_Part_2_Substance_Abuse",
+        "HIPAA_Mental_Health_Protection",
+        "HIPAA_HIV_Status_Protection",
+        "HIPAA_Privacy_Rule",
+        "Minimum_Necessary_Principle"
+      ]
+    },
+    {
+      "is_compliant": false,
+      "patient_id": "P_008",
+      "data_type": "general_health",
+      "has_consent": false,
+      "sender_org": "Primary Care Center",
+      "receiver_org": "Third-Party Administrator",
+      "violations": [
+        {
+          "rule_id": "HIPAA_\u00a7164.502",
+          "violation_type": "HIPAA",
+          "severity": "MEDIUM",
+          "description": "Healthcare data transferred to external organization without authorization",
+          "regulation": "45 CFR \u00a7164.502(b) - Authorization",
+          "data_involved": "general_health - General Health",
+          "remediation": "Obtain proper Authorization from patient before disclosure"
+        }
+      ],
+      "rules_checked": [
+        "CFR_Part_2_Substance_Abuse",
+        "HIPAA_Mental_Health_Protection",
+        "HIPAA_HIV_Status_Protection",
+        "HIPAA_Privacy_Rule",
+        "Minimum_Necessary_Principle"
+      ]
+    },
+    {
+      "is_compliant": false,
+      "patient_id": "P_009",
+      "data_type": "hiv_status",
+      "has_consent": false,
+      "sender_org": "Infectious Disease Clinic",
+      "receiver_org": "Data Analytics Company",
+      "violations": [
+        {
+          "rule_id": "HIPAA_\u00a7164.521",
+          "violation_type": "HIPAA",
+          "severity": "CRITICAL",
+          "description": "HIV/AIDS status disclosed without patient authorization",
+          "regulation": "45 CFR \u00a7164.521(b) - Access rights to PHI",
+          "data_involved": "HIV/AIDS Status",
+          "remediation": "Obtain explicit patient authorization for HIV/AIDS information sharing"
+        }
+      ],
+      "rules_checked": [
+        "CFR_Part_2_Substance_Abuse",
+        "HIPAA_Mental_Health_Protection",
+        "HIPAA_HIV_Status_Protection",
+        "HIPAA_Privacy_Rule",
+        "Minimum_Necessary_Principle"
+      ]
+    },
+    {
+      "is_compliant": true,
+      "patient_id": "P_010",
+      "data_type": "general_health",
+      "has_consent": true,
+      "sender_org": "Clinic B",
+      "receiver_org": "Clinic C",
+      "violations": [],
+      "rules_checked": [
+        "CFR_Part_2_Substance_Abuse",
+        "HIPAA_Mental_Health_Protection",
+        "HIPAA_HIV_Status_Protection",
+        "HIPAA_Privacy_Rule",
+        "Minimum_Necessary_Principle"
+      ]
+    }
+  ]
+}

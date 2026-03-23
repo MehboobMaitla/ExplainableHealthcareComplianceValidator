@@ -1,0 +1,212 @@
+[
+  {
+    "record_hash": "0xab0b3a01badaccc02020398c9852518ee500a27d1a8c5813ebdb3d579986b066",
+    "data": {
+      "timestamp": "2026-03-23T18:20:25.565872",
+      "patient_id": "P_001",
+      "data_type": "substance_abuse",
+      "is_compliant": false,
+      "sender_org": "Addiction Treatment Center A",
+      "receiver_org": "Insurance Company X",
+      "has_consent": false,
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "CFR_2_\u00a72.13",
+          "violation_type": "CFR Part 2",
+          "severity": "CRITICAL"
+        }
+      ]
+    },
+    "timestamp": "2026-03-23T18:20:25.565872",
+    "transaction_status": "logged_locally",
+    "blockchain_tx_hash": null,
+    "block_number": null
+  },
+  {
+    "record_hash": "0x160840f33b74368a5d2a1d294ebf8980c482037635172590a65bfcae6b3847a9",
+    "data": {
+      "timestamp": "2026-03-23T18:20:25.566363",
+      "patient_id": "P_002",
+      "data_type": "general_health",
+      "is_compliant": true,
+      "sender_org": "Hospital A",
+      "receiver_org": "Hospital B",
+      "has_consent": true,
+      "violation_count": 0,
+      "violations": []
+    },
+    "timestamp": "2026-03-23T18:20:25.566363",
+    "transaction_status": "logged_locally",
+    "blockchain_tx_hash": null,
+    "block_number": null
+  },
+  {
+    "record_hash": "0xac9a622894787498e3a80762bd87ccf54e0e608943773db144b3970fab56f0f0",
+    "data": {
+      "timestamp": "2026-03-23T18:20:25.566426",
+      "patient_id": "P_003",
+      "data_type": "mental_health",
+      "is_compliant": false,
+      "sender_org": "Psychiatric Hospital",
+      "receiver_org": "Research Institution",
+      "has_consent": false,
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "HIPAA_\u00a7164.504",
+          "violation_type": "HIPAA",
+          "severity": "HIGH"
+        }
+      ]
+    },
+    "timestamp": "2026-03-23T18:20:25.566426",
+    "transaction_status": "logged_locally",
+    "blockchain_tx_hash": null,
+    "block_number": null
+  },
+  {
+    "record_hash": "0xcf227231e6670e9fb2d13be252a15a694e928e7417c0432b214d3d914994ba99",
+    "data": {
+      "timestamp": "2026-03-23T18:20:25.566514",
+      "patient_id": "P_004",
+      "data_type": "hiv_status",
+      "is_compliant": true,
+      "sender_org": "Medical Clinic",
+      "receiver_org": "Specialty Hospital",
+      "has_consent": true,
+      "violation_count": 0,
+      "violations": []
+    },
+    "timestamp": "2026-03-23T18:20:25.566514",
+    "transaction_status": "logged_locally",
+    "blockchain_tx_hash": null,
+    "block_number": null
+  },
+  {
+    "record_hash": "0xa6c19ad3ab9452c7c187ed7365dac935ba66b8c5c3ff3917dbbfbff1679c519b",
+    "data": {
+      "timestamp": "2026-03-23T18:20:25.566543",
+      "patient_id": "P_005",
+      "data_type": "claim_data",
+      "is_compliant": true,
+      "sender_org": "Hospital C",
+      "receiver_org": "Insurance Company Y",
+      "has_consent": true,
+      "violation_count": 0,
+      "violations": []
+    },
+    "timestamp": "2026-03-23T18:20:25.566543",
+    "transaction_status": "logged_locally",
+    "blockchain_tx_hash": null,
+    "block_number": null
+  },
+  {
+    "record_hash": "0x9ba9f3356ff47d47d606313ac84aa97499929b56e4120b32f1b221a330ef3687",
+    "data": {
+      "timestamp": "2026-03-23T18:20:25.566562",
+      "patient_id": "P_006",
+      "data_type": "substance_abuse",
+      "is_compliant": true,
+      "sender_org": "Treatment Center B",
+      "receiver_org": "Medical Records Vault",
+      "has_consent": true,
+      "violation_count": 0,
+      "violations": []
+    },
+    "timestamp": "2026-03-23T18:20:25.566562",
+    "transaction_status": "logged_locally",
+    "blockchain_tx_hash": null,
+    "block_number": null
+  },
+  {
+    "record_hash": "0x7b74102c8707023cee290e0ff8270f3e0782e3e6dd9a911962a4a84dec0f0521",
+    "data": {
+      "timestamp": "2026-03-23T18:20:25.566583",
+      "patient_id": "P_007",
+      "data_type": "mental_health",
+      "is_compliant": false,
+      "sender_org": "Clinic A",
+      "receiver_org": "External Pharmacy",
+      "has_consent": false,
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "HIPAA_\u00a7164.504",
+          "violation_type": "HIPAA",
+          "severity": "HIGH"
+        }
+      ]
+    },
+    "timestamp": "2026-03-23T18:20:25.566583",
+    "transaction_status": "logged_locally",
+    "blockchain_tx_hash": null,
+    "block_number": null
+  },
+  {
+    "record_hash": "0xaeead8ce8249fa8339891a67526b1b8f47feda1ef0db39d7efa6960396fcf079",
+    "data": {
+      "timestamp": "2026-03-23T18:20:25.566634",
+      "patient_id": "P_008",
+      "data_type": "general_health",
+      "is_compliant": false,
+      "sender_org": "Primary Care Center",
+      "receiver_org": "Third-Party Administrator",
+      "has_consent": false,
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "HIPAA_\u00a7164.502",
+          "violation_type": "HIPAA",
+          "severity": "MEDIUM"
+        }
+      ]
+    },
+    "timestamp": "2026-03-23T18:20:25.566634",
+    "transaction_status": "logged_locally",
+    "blockchain_tx_hash": null,
+    "block_number": null
+  },
+  {
+    "record_hash": "0x421aa9e40eb8c740d58f6d0a56dd1cae5e49b8f2fb5ca59316e2ab13bef0a106",
+    "data": {
+      "timestamp": "2026-03-23T18:20:25.566713",
+      "patient_id": "P_009",
+      "data_type": "hiv_status",
+      "is_compliant": false,
+      "sender_org": "Infectious Disease Clinic",
+      "receiver_org": "Data Analytics Company",
+      "has_consent": false,
+      "violation_count": 1,
+      "violations": [
+        {
+          "rule_id": "HIPAA_\u00a7164.521",
+          "violation_type": "HIPAA",
+          "severity": "CRITICAL"
+        }
+      ]
+    },
+    "timestamp": "2026-03-23T18:20:25.566713",
+    "transaction_status": "logged_locally",
+    "blockchain_tx_hash": null,
+    "block_number": null
+  },
+  {
+    "record_hash": "0x994c12a8866576749b0f68f543c3a73fa4a67f25f34b00814e3a94bc5fbb351a",
+    "data": {
+      "timestamp": "2026-03-23T18:20:25.566791",
+      "patient_id": "P_010",
+      "data_type": "general_health",
+      "is_compliant": true,
+      "sender_org": "Clinic B",
+      "receiver_org": "Clinic C",
+      "has_consent": true,
+      "violation_count": 0,
+      "violations": []
+    },
+    "timestamp": "2026-03-23T18:20:25.566791",
+    "transaction_status": "logged_locally",
+    "blockchain_tx_hash": null,
+    "block_number": null
+  }
+]

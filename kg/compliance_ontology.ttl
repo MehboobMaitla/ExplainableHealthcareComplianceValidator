@@ -1,0 +1,96 @@
+@prefix data: <http://healthcare-compliance.org/data/> .
+@prefix hco: <http://healthcare-compliance.org/ontology/> .
+@prefix hipaa: <http://healthcare-compliance.org/hipaa/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+hco:ComplianceStatus a rdfs:Class ;
+    rdfs:label "Compliance Status" ;
+    rdfs:comment "Result of compliance validation" .
+
+hco:Consent a rdfs:Class ;
+    rdfs:label "Consent" ;
+    rdfs:comment "Represents patient consent for data sharing" .
+
+hco:DataTransfer a rdfs:Class ;
+    rdfs:label "Data Transfer" ;
+    rdfs:comment "Represents a healthcare data transfer/exchange transaction" .
+
+hco:DataType a rdfs:Class ;
+    rdfs:label "Data Type" ;
+    rdfs:comment "Types of healthcare data (e.g., substance_abuse, mental_health, general_health)" .
+
+hco:Organization a rdfs:Class ;
+    rdfs:label "Organization" ;
+    rdfs:comment "Healthcare organization or data handler" .
+
+hco:Patient a rdfs:Class ;
+    rdfs:label "Patient" ;
+    rdfs:comment "Represents a patient in the healthcare system" .
+
+hco:Violation a rdfs:Class ;
+    rdfs:label "Violation" ;
+    rdfs:comment "Represents a compliance violation" .
+
+data:claim_data a hco:DataType ;
+    rdfs:label "Insurance Claim Data" ;
+    rdfs:comment "Insurance claim and billing data" .
+
+data:general_health a hco:DataType ;
+    rdfs:label "General Health Data" ;
+    rdfs:comment "General health information and medical history (HIPAA protected)" .
+
+data:hiv_status a hco:DataType ;
+    rdfs:label "HIV/AIDS Status" ;
+    rdfs:comment "HIV/AIDS status and treatment data (HIPAA sensitive)" .
+
+data:mental_health a hco:DataType ;
+    rdfs:label "Mental Health Data" ;
+    rdfs:comment "Mental health and psychiatric treatment data (HIPAA sensitive)" .
+
+data:substance_abuse a hco:DataType ;
+    rdfs:label "Substance Abuse Treatment Data" ;
+    rdfs:comment "Highly sensitive data related to substance abuse treatment (CFR Part 2 protected)" .
+
+hipaa:CFRPart2_SubstanceAbuse a hco:ComplianceRule ;
+    rdfs:comment "CFR Part 2 Rule: Substance abuse treatment data (DATA/substance_abuse) CANNOT be shared without explicit patient consent. Violation of 42 CFR Part 2.13" .
+
+hipaa:MentalHealth_Protection a hco:ComplianceRule ;
+    rdfs:comment "HIPAA Psychological Rule: Mental health and psychiatric data requires explicit consent. Violation of 45 CFR §164.501" .
+
+hipaa:PrivacyRule_PHISharing a hco:ComplianceRule ;
+    rdfs:comment "HIPAA Rule: Protected Health Information (PHI) can only be shared with explicit consent. Violation of 45 CFR §164.502" .
+
+hco:hasConsent a rdf:Property ;
+    rdfs:domain hco:DataTransfer ;
+    rdfs:range xsd:boolean .
+
+hco:hasDataType a rdf:Property ;
+    rdfs:domain hco:DataTransfer ;
+    rdfs:range hco:DataType .
+
+hco:hasPatientID a rdf:Property ;
+    rdfs:domain hco:DataTransfer ;
+    rdfs:range rdfs:Literal .
+
+hco:isCompliant a rdf:Property ;
+    rdfs:domain hco:DataTransfer ;
+    rdfs:range xsd:boolean .
+
+hco:receivedBy a rdf:Property ;
+    rdfs:domain hco:DataTransfer ;
+    rdfs:range hco:Organization .
+
+hco:regulationType a rdf:Property ;
+    rdfs:domain hco:Violation ;
+    rdfs:range rdfs:Literal .
+
+hco:sentBy a rdf:Property ;
+    rdfs:domain hco:DataTransfer ;
+    rdfs:range hco:Organization .
+
+hco:violationReason a rdf:Property ;
+    rdfs:domain hco:Violation ;
+    rdfs:range rdfs:Literal .
+

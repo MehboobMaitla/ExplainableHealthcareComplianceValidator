@@ -1,0 +1,29 @@
+{
+  "report_generated": "2026-03-23T18:20:25.566910",
+  "summary": {
+    "total_transactions": 10,
+    "compliant": 5,
+    "non_compliant": 5,
+    "compliance_rate": 50.0,
+    "total_violations": 5
+  },
+  "severity_breakdown": {
+    "CRITICAL": 2,
+    "HIGH": 2,
+    "MEDIUM": 1,
+    "LOW": 0
+  },
+  "violations_by_organization": {
+    "Addiction Treatment Center A": 1,
+    "Psychiatric Hospital": 1,
+    "Clinic A": 1,
+    "Primary Care Center": 1,
+    "Infectious Disease Clinic": 1
+  },
+  "data_types_involved": {
+    "substance_abuse": 1,
+    "mental_health": 2,
+    "general_health": 1,
+    "hiv_status": 1
+  }
+}
